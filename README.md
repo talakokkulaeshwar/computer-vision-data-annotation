@@ -1,2 +1,24 @@
-# computer-vision-data-annotation
-Annotated traffic surveillance videos using CVAT by creating accurate bounding boxes and object tracking for vehicles and pedestrians, Performed video object detection, frame-by-frame annotation, quality assurance, and dataset preparation for computer vision and AI model training.
+# Video Object Detection using CVAT
+
+## Project Overview
+This repository showcases my experience in video object detection and annotation using CVAT.
+
+## Responsibilities
+- Video object annotation
+- Bounding box creation
+- Object tracking across frames
+- Vehicle and pedestrian detection
+- Quality assurance of annotations
+- Dataset preparation for AI/ML models
+
+## Tools Used
+- CVAT (Computer Vision Annotation Tool)
+- GitHub
+
+## Skills
+- Computer Vision
+- Video Annotation
+- Object Detection
+- Object Tracking
+- Data Labeling
+- AI Dataset Preparation
